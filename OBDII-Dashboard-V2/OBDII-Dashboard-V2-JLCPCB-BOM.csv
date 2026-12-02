@@ -1,0 +1,16 @@
+Comment,Designator,Footprint,JLCPCB Part #,Manufacturer,Manufacturer Part Number,Quantity,Selection notes
+Magnetic sound transducer 2.5 kHz,BZ1,PUIAudio_SMT_0825_S_4_R,,PUI Audio,SMT-0825-S-4-R,1,Review GPIO drive capability against 90 mA maximum rated drive current
+10 uF 25 V X5R,"C1,C3,C5",0805,C3909351,Murata,GRM21BR61E106KA73K,3,Check effective capacitance and regulator output capacitor requirements
+100 nF 50 V X7R,"C2,C4,C7,C8",0805,C77082,Murata,GRM21BR71H104KA01L,4,
+10 V bidirectional TVS,"D1,D5,D6",SMA,,Littelfuse,SMAJ10CA,3,As specified in design
+Red indicator LED,"D2,D4",0805,C94868,Lite-On,LTST-C170KRKT,2,Red selected for both indicators
+1 A 1000 V rectifier,D3,SMA,C144860,Vishay,S1M-E3/61T,1,Proposed surface-mount replacement for axial 1N4007
+4-position vertical socket,J1,PinSocket_1x04_P2.54mm_Vertical,,Samtec,SSW-104-01-G-S,1,Check mating height
+USB-C receptacle candidate,P1,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C3020560,GCT,USB4105-GF-A,1,HOLD - schematic specifies plug and board uses modified receptacle footprint
+5.1 kOhm 1% 125 mW,"R1,R2",0805,C4265134,Yageo,AF0805FR-075K1L,2,
+1 kOhm 1% 125 mW,R3,0805,C95781,Yageo,RC0805FR-071KL,1,
+10 kOhm 1% 125 mW,"R6,R7",0805,C84376,Yageo,RC0805FR-0710KL,2,
+Normally open tactile switch,"SW1,SW2",SW_Push_1P1T_NO_CK_KSC9xxG,,C&K / Littelfuse,KSC921G LFS,2,Candidate per series ordering scheme - confirm gull-wing variant availability and 7.7 mm height
+4 inch touch LCD module,U1,PinHeader_1x14_P2.54mm_Vertical,,,,1,HOLD - confirm exact display model and mating arrangement before assigning part
+3.3 V fixed regulator,U3,SOT-223-3_TabPin2,C6186,Advanced Monolithic Systems,AMS1117-3.3,1,
+ESP32-S3 module with PCB antenna,U5,ESP32-S3-WROOM-1,C2913198,Espressif Systems,ESP32-S3-WROOM-1-N8,1,Proposed 8 MB flash without PSRAM - confirm firmware and display memory requirements
